@@ -1,5 +1,7 @@
 # Picture book spread calculator for KDP paperbacks
 
+**Planning a short book?** [Download the 24, 32 and 72-page maps](page-plans.md) or [build a custom page plan](https://foldleaf-studio.comet-mink-8698.chatgpt.site/picture-book-page-planner?utm_source=github). See how a separate dedication can move a spread and add two pages.
+
 A free, dependency-free Python calculator for artists who already have a trim size and need to set up a full-bleed canvas. It doesn't open or upload your art.
 
 [Check a JPG or PNG in the browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-spread-calculator?utm_source=github#calculator) · [Official KDP trim and bleed guide](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6)
