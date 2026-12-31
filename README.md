@@ -6,6 +6,14 @@ A free, dependency-free Python calculator for artists who already have a trim si
 
 [Check a JPG or PNG in the browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-spread-calculator?utm_source=github#calculator) · [Official KDP trim and bleed guide](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6)
 
+## Check a two-page PDF proof
+
+[Open the sample proof](Foldleaf-sample.pdf) from *The Quiet Voyage*. Choose two-page view and turn off “show cover” for this short exercise. The whale's head should be on the left and the lighthouse on the right. In a whole book with a right-hand title page, these would be pages 2 and 3.
+
+- Inspect the two pages individually. Both measure 621 × 630 points (8.625 × 8.75 inches), including bleed for an 8.5-inch square trim. With Poppler, run `pdfinfo -f 1 -l 2 -box Foldleaf-sample.pdf`.
+- Compare [the three-page exercise](size-drill.pdf). Its last page is twice as wide. A single wide PDF page and a pair of facing pages can look identical on screen. [KDP's paperback requirements](https://kdp.amazon.com/en_US/help/topic/G201857950) call for individual pages.
+- [Make a proof with your own JPG or PNG](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#tryArt). Choose **Try my spread**, set the trim, adjust the crop if needed and use **Save my proof PDF**. The browser creates a low-resolution copy on your device. Review labels stay on the pages. Do not upload it as a manuscript.
+
 ## Where will the fold cut my illustration?
 
 [Try a JPG or PNG on a facing-page preview](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#tryArt). Choose **Try my spread**. Adjust the crop, then toggle the pages apart. This free preview stays in your browser. It does not export a book.
