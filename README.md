@@ -6,6 +6,27 @@ A free, dependency-free Python calculator for artists who already have a trim si
 
 [Check a JPG or PNG in the browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-spread-calculator?utm_source=github#calculator) · [Official KDP trim and bleed guide](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6)
 
+## Where will the fold cut my illustration?
+
+[Try a JPG or PNG on a facing-page preview](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#tryArt). Choose **Try my spread**. Adjust the crop, then toggle the pages apart. This free preview stays in your browser. It does not export a book.
+
+For a blank canvas, open a trim size below, then download the raw SVG. These overlays are for full-bleed, left-to-right paperback interiors with 24–150 pages. They are independent of the app.
+
+|Trim per page (in)|Whole canvas with bleed (in)|Whole canvas at 300 ppi (px)|
+|---|---|---|
+|[8.5 × 8.5](guides/8.5x8.5.svg)|17.25 × 8.75|5175 × 2625|
+|[8.25 × 8.25](guides/8.25x8.25.svg)|16.75 × 8.5|5025 × 2550|
+|[8 × 10](guides/8x10.svg)|16.25 × 10.25|4875 × 3075|
+|[8.5 × 11](guides/8.5x11.svg)|17.25 × 11.25|5175 × 3375|
+|[7 × 10](guides/7x10.svg)|14.25 × 10.25|4275 × 3075|
+|[6 × 9](guides/6x9.svg)|12.25 × 9.25|3675 × 2775|
+
+1. Make a canvas at the **whole** size. Place the SVG on its own layer and align all four canvas edges. Some editors ignore inch units. Check both dimensions before drawing.
+2. Extend the background past the orange trim line to the edge. Purple marks the split. Green marks a 0.375 in inset from each file edge on each page. Keep words and faces well inside the green boxes. Binding may hide more of the image.
+3. **Delete the overlay before export.** Export individual pages at the intended physical size and inspect a proof. For example, an 8.5 in square book has an 8.625 × 8.75 in page with bleed. The 300 ppi midpoint is 2587.5 px. Avoid rounding both halves down.
+
+[Check the current KDP margin rules](https://kdp.amazon.com/en_US/help/topic/G201857950). The guide cannot predict print approval.
+
 ## Which page is the wrong size?
 
 [Check a PDF locally in your browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-pdf-page-size-checker?utm_source=github) or [download a three-page exercise](size-drill.pdf). Choose 8.5 × 8.5 in and full bleed. You can also inspect the file with the free Poppler command `pdfinfo -f 1 -l 3 -box size-drill.pdf`. One inch is 72 points.

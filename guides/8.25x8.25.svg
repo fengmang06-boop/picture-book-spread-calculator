@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16.75in" height="8.5in" viewBox="0 0 1206 612">
+  <title>8.25 by 8.25 inch picture book • full bleed • guide only</title>
+  <desc>Orange marks trim. Purple dashes indicate the split. Keep important details inside the green boxes. Delete this overlay before export.</desc>
+  <g fill="none" stroke-width="1">
+    <rect id="trim" x="9" y="9" width="1188" height="594" stroke="#e04b11"/>
+    <path id="split" d="M603 0V612" stroke="#753bd0" stroke-dasharray="7 4"/>
+    <rect id="left" x="27" y="27" width="549" height="558" stroke="#008262" stroke-dasharray="2 2"/>
+    <rect id="right" x="630" y="27" width="549" height="558" stroke="#008262" stroke-dasharray="2 2"/>
+  </g>
+  <g fill="#12354a" text-anchor="middle" font-family="sans-serif" font-size="13">
+    <text x="301.5" y="51">LEFT  ·  even  ·  8.25 × 8.25 in</text>
+    <text x="904.5" y="51">RIGHT  ·  odd  ·  8.25 × 8.25 in</text>
+    <text x="301.5" y="567">REMOVE GUIDE BEFORE EXPORT</text>
+    <text x="904.5" y="567">REMOVE GUIDE BEFORE EXPORT</text>
+  </g>
+</svg>
