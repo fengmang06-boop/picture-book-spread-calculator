@@ -6,6 +6,18 @@ A free, dependency-free Python calculator for artists who already have a trim si
 
 [Check a JPG or PNG in the browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-spread-calculator?utm_source=github#calculator) · [Official KDP trim and bleed guide](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6)
 
+## Verify a split with a one-inch ruler
+
+[Open the free ruler demo](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#tryRuler) · [Download the original PNG](foldleaf-ruler.png) · [Check the two-page proof](Foldleaf-ruler.pdf)
+
+1. Tap **Split a ruler sample** or open the downloaded PNG with **Try my spread**. Leave trim at 8.5 × 8.5 inches. The source is 5,175 × 2,625 pixels. Expect 300 ppi and 0.0% cropped.
+2. In **Book view**, the green page (02, left) and the gold page (03, right) meet at the fold. In **Print pages**, the arrows face inward. The coral line is ⅛ inch from the outside, top and bottom edges. There is no extra bleed at the spine. The dashed rectangles show the ⅜-inch reference inset for this example.
+3. Tap **Save ruler proof PDF**. Read the measured size below the button, then **Recheck the downloaded file**. Select the saved PDF. Expect two individual pages of 621 × 630 points (8.625 × 8.75 in) and no size issues. An independent check with Poppler is `pdfinfo -f 1 -l 2 -box Foldleaf-ruler.pdf`.
+4. Major ticks should be 72 points apart. Measure the distance from 1 to 8 on either page for a seven-inch span. The first tick labelled 1 is one inch from the outer trim line. Zoom on a phone does not show physical inches. Rounding and JPEG compression can blur a tick slightly.
+5. As a control, select **no bleed** in the PDF checker. Both pages should now be flagged. Restore full bleed. Use **Reset** on the spread preview and try a different image. Different trim sizes change the crop and invalidate the printed ruler scale.
+
+These reduced, labelled pages are for checking layout only. A correct page box does not verify ink coverage, binding or print acceptance.
+
 ## Check a two-page PDF proof
 
 [Open the sample proof](Foldleaf-sample.pdf) from *The Quiet Voyage*. Choose two-page view and turn off “show cover” for this short exercise. The whale's head should be on the left and the lighthouse on the right. In a whole book with a right-hand title page, these would be pages 2 and 3.
