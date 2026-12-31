@@ -6,6 +6,19 @@ A free, dependency-free Python calculator for artists who already have a trim si
 
 [Check a JPG or PNG in the browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-spread-calculator?utm_source=github#calculator) · [Official KDP trim and bleed guide](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6)
 
+## Does your phone spread turn or flip?
+
+[Download the original camera test JPEG](Foldleaf-turn.jpg) · [Compare the two-page proof](Foldleaf-turn.pdf) · [Open the orientation check](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#orientation)
+
+This synthetic image has a 90° EXIF orientation instruction (tag 6). The encoded frame is 2,625 × 5,175 pixels. An orientation-aware viewer should show a wide, upright spread of 5,175 × 2,625 pixels. Save the original file instead of a screenshot. Some editors rotate the pixels and remove the tag on save.
+
+1. Open the JPEG in your viewer. The top blocks should be coral and green. Blue and yellow belong below them. Read **LEFT** on navy and **RIGHT** on cream. The letters run A → B, then C → D. The dots sit near the fold. Sideways lettering suggests an ignored or repeated rotation. Backwards lettering suggests an extra reflection.
+2. In Foldleaf, choose **Try my spread**. At 8.5 × 8.5 inches with bleed, the whole canvas measures 17.25 × 8.75 inches. Both pixel dimensions give 300 ppi. The illustration is deliberately asymmetric so a swapped half is easy to see.
+3. Save the free labelled proof and compare both pages to the PDF above. Its pages are 621 × 630 points each. The screen proof uses reduced images. The 300 ppi reading describes the source at the chosen crop. A correct page size cannot certify print quality.
+4. If your original has an invalid tag, check the intended direction in an editor, then export a new still with upright pixels. Without a tag, software cannot recover the photographer’s intent.
+
+The examples and browser checks are free. The one-time $4.99 desktop download exports a whole interior. Owners of Foldleaf 1.0 can [create the 1.0.1 JPEG update locally](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#orientation) from the unmodified Foldleaf.html in the original ZIP. Open the newly saved copy in desktop Chrome. Keep the original as a backup. The separate CSV page map lists source filenames, so review it before sharing.
+
 ## Verify a split with a one-inch ruler
 
 [Open the free ruler demo](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#tryRuler) · [Download the original PNG](foldleaf-ruler.png) · [Check the two-page proof](Foldleaf-ruler.pdf)
