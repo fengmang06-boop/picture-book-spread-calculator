@@ -4,6 +4,20 @@ A free, dependency-free Python calculator for artists who already have a trim si
 
 [Check a JPG or PNG in the browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-spread-calculator?utm_source=github#calculator) · [Official KDP trim and bleed guide](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6)
 
+## Which page is the wrong size?
+
+[Check a PDF locally in your browser](https://foldleaf-studio.comet-mink-8698.chatgpt.site/kdp-pdf-page-size-checker?utm_source=github) or [download a three-page exercise](size-drill.pdf). Choose 8.5 × 8.5 in and full bleed. You can also inspect the file with the free Poppler command `pdfinfo -f 1 -l 3 -box size-drill.pdf`. One inch is 72 points.
+
+|Page|MediaBox size in points|What to do|
+|---|---|---|
+|1|621 × 630|The size matches. Inspect the artwork separately.|
+|2|612 × 612|The page stops at trim. Extend the artwork at the top, bottom and outside edge.|
+|3|1242 × 630|A complete spread. Check the fold and export the two halves as individual pages.|
+
+The sample contains deliberate errors and reduced artwork. Do not send it to print. A useful control is to switch to no bleed. Page 2 should then match while page 1 should be flagged. See the [paperback submission guidelines](https://kdp.amazon.com/en_US/help/topic/G201857950).
+
+The browser reads unencrypted PDFs of up to 50 MB and 150 pages, shows a filtered list and saves a plain-text report. It does not upload the file. The geometry function in [page-size.js](page-size.js) accepts MediaBox and CropBox coordinates, rotation in degrees and the PDF UserUnit. The comparison allows 0.01 point per dimension. It cannot verify artwork coverage or predict print approval. To reproduce the geometry checks, run `node test-page-size.js`. The sample artwork is from my book demo, *The Quiet Voyage*.
+
 ## The 1-pixel trap
 
 For an 8.5 × 8.5 inch book, one page with bleed measures 8.625 × 8.75 inches. At 300 ppi the width works out to 2,587.5 pixels. Rounding each page up gives 2,588 pixels. Doubling that gives 5,176.
