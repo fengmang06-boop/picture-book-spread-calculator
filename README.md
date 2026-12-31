@@ -17,7 +17,7 @@ This synthetic image has a 90° EXIF orientation instruction (tag 6). The encode
 3. Save the free labelled proof and compare both pages to the PDF above. Its pages are 621 × 630 points each. The screen proof uses reduced images. The 300 ppi reading describes the source at the chosen crop. A correct page size cannot certify print quality.
 4. If your original has an invalid tag, check the intended direction in an editor, then export a new still with upright pixels. Without a tag, software cannot recover the photographer’s intent.
 
-The examples and browser checks are free. The one-time $4.99 desktop download exports a whole interior. Owners of Foldleaf 1.0 can [create the 1.0.1 JPEG update locally](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#orientation) from the unmodified Foldleaf.html in the original ZIP. Open the newly saved copy in desktop Chrome. Keep the original as a backup. The separate CSV page map lists source filenames, so review it before sharing.
+The examples and browser checks are free. The $4.99 one-time download exports a whole interior. **The ZIP contains Foldleaf 1.0.** Before importing phone JPEGs, extract the ZIP and [open the free 1.0.1 update](https://foldleaf-studio.comet-mink-8698.chatgpt.site/?utm_source=github#update) online in desktop Chrome. Select the original `Foldleaf.html` to create a separate copy locally. Keep the original. Check Downloads for `Foldleaf-1.0.1.html`. If it is missing, allow downloads for this site and select the original again. Open the new file offline and confirm **Foldleaf Studio 1.0.1**. The separate CSV page map lists source filenames, so review it before sharing.
 
 ## Verify a split with a one-inch ruler
 
