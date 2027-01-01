@@ -31,6 +31,10 @@ The examples and browser checks are free. The $4.99 one-time download exports a 
 
 These reduced, labelled pages are for checking layout only. A correct page box does not verify ink coverage, binding or print acceptance.
 
+## From preview to PDF
+
+Why does the second illustration land on pages 4 and 5? [Follow one spread through a 24-page export](preview-to-export.md). Compare the preview, the two printed-page views and the actual CSV page map from *The Quiet Voyage*.
+
 ## Check a two-page PDF proof
 
 [Open the sample proof](Foldleaf-sample.pdf) from *The Quiet Voyage*. Choose two-page view and turn off “show cover” for this short exercise. The whale's head should be on the left and the lighthouse on the right. In a whole book with a right-hand title page, these would be pages 2 and 3.
